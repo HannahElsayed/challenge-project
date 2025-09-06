@@ -1,0 +1,84 @@
+
+*{
+     font-family: 'Figtree';
+    font-weight: 1000;
+    font-style: normal;
+   
+}
+body{
+    background-color: hsl(47, 88%, 63%);
+    font-family:'figtree';
+   display: flex;
+   justify-content: center;
+    align-items: center;  
+}
+.all{
+    background-color: white;
+    background-size: 50px;
+    
+   
+    border-radius: 15px;
+    box-shadow: 20px 20px black;
+    width: auto;
+   padding: 30px;
+    font-family: 'figtree';
+    display: inline-flex;
+    border: 2px solid black;
+    margin: 40px;
+   
+  
+}
+.img1{
+    justify-content: center;
+    align-items: center;
+  border-radius: 20px;
+   overflow: hidden;
+}
+.part{
+    width: 350px;
+    color: hsl(0, 0%, 42%);
+    font-family:'figtree'; 
+}
+.par1{
+    font-size: 10px;
+}
+button{
+ color: black;
+ background-color:hsl(47, 88%, 63%);
+ border-radius: 7px;
+ border: none;
+margin-top: 15px;
+font-size: 20px;
+text-align: center;
+width: 110px;
+height: 35px;
+font-family:'figtree';   
+cursor: pointer;
+}
+p{
+    font-size: 16px;
+    font-family: 'figtree';
+    font-style: italic;
+}
+.photo-row{
+    display: flex;
+}
+.img2{
+    display: flex;
+}
+h2{
+    display: flex;
+    margin-left: 10px; 
+ font-family:'figtree';
+    font-size: 16px;
+}
+.par2{
+    display: flex;
+      font-family:'figtree';
+}
+button:hover{
+    background-color: black;
+    color:hsl(47, 88%, 63%) ;
+    transition:0.5s all ease-in ;
+}
+
